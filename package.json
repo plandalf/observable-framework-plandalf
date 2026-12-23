@@ -1,0 +1,8 @@
+{
+ "name":"observable-framework-plandalf","version":"1.0.0","type":"module",
+ "description":"Buy buttons, inline Checkouts and Deadline timers for Observable Framework",
+ "license":"MIT","author":"Plandalf","repository":"github:plandalf/observable-framework-plandalf",
+ "keywords":["observablehq","markdown-it","checkout"],"engines":{"node":">=18"},
+ "exports":"./index.js","files":["index.js","markup.js","logo.png","CHANGELOG.md"],
+ "scripts":{"test":"node --test test.js","lint":"node --check index.js && node --check markup.js"}
+}
